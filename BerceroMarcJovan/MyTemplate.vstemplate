@@ -1,0 +1,46 @@
+<VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
+  <TemplateData>
+    <Name>BerceroMarcJovan</Name>
+    <Description>&lt;No description available&gt;</Description>
+    <ProjectType>CSharp</ProjectType>
+    <ProjectSubType>
+    </ProjectSubType>
+    <SortOrder>1000</SortOrder>
+    <CreateNewFolder>true</CreateNewFolder>
+    <DefaultName>BerceroMarcJovan</DefaultName>
+    <ProvideDefaultName>true</ProvideDefaultName>
+    <LocationField>Enabled</LocationField>
+    <EnableLocationBrowseButton>true</EnableLocationBrowseButton>
+    <CreateInPlace>true</CreateInPlace>
+    <Icon>__TemplateIcon.ico</Icon>
+  </TemplateData>
+  <TemplateContent>
+    <Project TargetFileName="BerceroMarcJovan.csproj" File="BerceroMarcJovan.csproj" ReplaceParameters="true">
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddDrink.cs">AddDrink.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddDrink.Designer.cs">AddDrink.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddDrink.resx">AddDrink.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddFood.cs">AddFood.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddFood.Designer.cs">AddFood.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="AddFood.resx">AddFood.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Form1.cs">Form1.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Form1.Designer.cs">Form1.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Form1.resx">Form1.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Orders.cs">Orders.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Orders.Designer.cs">Orders.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Orders.resx">Orders.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="ProcessOrder.cs">ProcessOrder.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="ProcessOrder.Designer.cs">ProcessOrder.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="ProcessOrder.resx">ProcessOrder.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Products.cs">Products.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Products.Designer.cs">Products.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Products.resx">Products.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Program.cs">Program.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveDrink.cs">RemoveDrink.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveDrink.Designer.cs">RemoveDrink.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveDrink.resx">RemoveDrink.resx</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveFood.cs">RemoveFood.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveFood.Designer.cs">RemoveFood.Designer.cs</ProjectItem>
+      <ProjectItem ReplaceParameters="true" TargetFileName="RemoveFood.resx">RemoveFood.resx</ProjectItem>
+    </Project>
+  </TemplateContent>
+</VSTemplate>
